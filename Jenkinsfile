@@ -2,14 +2,14 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "atharvk77/java-docker-jenkins-pipeline"   // ✅ Docker Hub repo name
+        DOCKER_IMAGE = "akashp1234/ise3"   // ✅ Docker Hub repo name
     }
 
     stages {
         stage('Checkout') {
             steps {
                 // ✅ Checkout from main branch
-                git branch: 'main', url: 'https://github.com/AtharvKemkar7/java-docker-jenkins-pipeline.git'
+                git branch: 'main', url: 'https://github.com/akash13098/ise3.git'
             }
         }
 
